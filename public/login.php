@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
-require_once _DIR_ . '/../src/users.php';
-require_once _DIR_ . '/../src/csrf.php';
+require_once __DIR__ . '/../src/users.php';
+require_once __DIR__ . '/../src/csrf.php';
 session_start();
 
 $error = '';
